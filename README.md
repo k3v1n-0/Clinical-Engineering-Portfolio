@@ -23,7 +23,7 @@ I am working towards developing practical knowledge and technical skills relevan
 |---|---|
 | PAHO – Introduction to Biomedical Technology | Completed |
 | Kaggle Learn – Pandas | Completed |
-| Infusion Pump Technical Study | In Progress |
+| [Infusomat® Space Equipment Study](01_Equipment_Studies/Infusion_Pump/README.md) | Completed |
 | Hospital Equipment Inventory & Downtime Dashboard | Planned |
 | Medical Equipment Acceptance Checklist Pack | Planned |
 | Medical Device Risk-Control Casebook | Planned |
