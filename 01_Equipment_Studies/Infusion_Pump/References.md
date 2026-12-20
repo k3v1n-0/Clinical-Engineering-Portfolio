@@ -29,14 +29,16 @@ The following sections were used to guide the equipment study:
 
 Page references should be checked against the exact manual edition used.
 
-## 3. Portfolio Documents Based on the Manual Study
+## 3. Portfolio Documents
 
 This equipment study is organised into the following documents:
 
-1. `Equipment_Identification.md`
-2. `Working_Principle.md`
-3. `Safety_Systems_and_Alarms.md`
-4. `Clinical_Engineering_Inspection_and_Maintenance.md`
+1. [Study Overview](README.md)
+2. [Equipment Identification](Equipment_Identification.md)
+3. [Working Principle](Working_Principle.md)
+4. [Safety Systems and Alarms](Safety_Systems_and_Alarms.md)
+5. [Clinical Engineering Inspection and Maintenance](Clinical_Engineering_Inspection_and_Maintenance.md)
+6. [References and Further Reading](References.md)
 
 These documents summarise selected information from the manufacturer's manual and include educational explanations.
 
